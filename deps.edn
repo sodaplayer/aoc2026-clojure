@@ -1,0 +1,5 @@
+{:paths ["src" "resources"]
+ :aliases
+ {:test {:extra-paths ["test"]}
+  :repl {:extra-deps {com.bhauman/rebel-readline {:mvn/version "0.1.11"}}
+         :main-opts  ["-m" "rebel-readline.main"]}}}
